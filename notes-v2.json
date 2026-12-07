@@ -1,0 +1,137 @@
+{
+  "date_line": "7 DECEMBER 2026",
+  "weekday": "MONDAY",
+  "edition": "EVENING EDITION",
+  "deck": [
+    "Eisenkot forms government without Netanyahu; Knesset vote in 7 days",
+    "US admits F-16 downed over Hormuz was friendly fire; pilot rescued by drone boat",
+    "Pakistan blames Indian spy agency for Reko Diq bombing; Barrick suspends mine"
+  ],
+  "heroes": [
+    {
+      "label": "OFFICIAL",
+      "head": "US F-16 Downed Over Hormuz Was Friendly Fire",
+      "deck": "OFFICIAL · US military: jet downed by 'incorrect targeting' from another US aircraft; pilot ejected, rescued by a drone boat.",
+      "why": "Friendly-fire loss at the world's busiest oil chokepoint.",
+      "sources": ["Al Jazeera", "BBC World", "AP"],
+      "scene": "intercept"
+    },
+    {
+      "label": "CONFIRMED",
+      "head": "Eisenkot Forms a Government Without Netanyahu",
+      "deck": "CONFIRMED · AP & BBC: government formed for parliament approval, Knesset vote within 7 days; ex-IDF general set to be Israel's 15th PM.",
+      "why": "The longest-serving prime minister in Israel's history faces a confidence vote within days.",
+      "sources": ["AP", "BBC World", "NPR"],
+      "scene": "knesset"
+    },
+    {
+      "label": "CONFIRMED",
+      "head": "Pakistan Blames India Spy Agency for Mine Bomb",
+      "deck": "CONFIRMED · BBC & NPR: Islamabad names Indian spy agency in the Reko Diq car bomb that killed 8; India calls it 'baseless'; Barrick suspends work.",
+      "why": "One of the world's largest mining projects halts as nuclear-armed neighbours trade blame.",
+      "sources": ["BBC World", "NPR", "Al Jazeera"],
+      "scene": "armoured"
+    }
+  ],
+  "columns": [
+    {
+      "continent": "EUROPE & RUSSIA",
+      "scene": "flags",
+      "items": [
+        { "num": "04", "place": "PARIS", "text": "Bolloré stands trial for corruption over Togo, Guinea election campaigns", "source": "France 24", "label": "REPORTED" },
+        { "num": "05", "place": "MOSCOW", "text": "Blast at main nuclear arms research center kills 5; no radiation leaked", "source": "AP", "label": "REPORTED" },
+        { "num": "06", "place": "LONDON", "text": "UK to supply Ukraine long-range cruise missiles as Zelenskyy visits", "source": "AP", "label": "REPORTED" },
+        { "num": "07", "place": "BERLIN", "text": "Ford pulls plug on German production after three generations", "source": "DW", "label": "REPORTED" }
+      ]
+    },
+    {
+      "continent": "MIDDLE EAST & ASIA",
+      "scene": "siege",
+      "items": [
+        { "num": "08", "place": "FUZHOU", "text": "Highway tunnel fire traps vehicles in Fujian, kills 26", "source": "NPR + DW", "label": "CONFIRMED" },
+        { "num": "09", "place": "KUALA LUMPUR", "text": "Malaysia deports 1,450 Myanmar nationals despite UN safety fears", "source": "NPR + France 24", "label": "CONFIRMED" },
+        { "num": "10", "place": "GAZA", "text": "Israel kills Hamas armed-wing chief in Gaza City strike", "source": "Al Jazeera + BBC", "label": "CONFIRMED" },
+        { "num": "11", "place": "RIYADH", "text": "Houthi drone strikes iconic Faisaliah Tower", "source": "Al Jazeera + NPR", "label": "CONFIRMED" }
+      ]
+    },
+    {
+      "continent": "AFRICA",
+      "scene": "delegates",
+      "items": [
+        { "num": "12", "place": "ABUJA", "text": "Central Nigeria village attacks death toll climbs to 98", "source": "Al Jazeera + BBC + France 24", "label": "CONFIRMED" },
+        { "num": "13", "place": "CAPE TOWN", "text": "122 bodies found at South African funeral home; families demand answers", "source": "DW", "label": "REPORTED" },
+        { "num": "14", "place": "MOGADISHU", "text": "Nearly 80 soldiers killed as Somalia clashes enter second day", "source": "AP + Al Jazeera", "label": "CONFIRMED" },
+        { "num": "15", "place": "WASHINGTON", "text": "US bars South Africa from G20 summit in Florida", "source": "AP", "label": "REPORTED" }
+      ]
+    },
+    {
+      "continent": "AMERICAS",
+      "scene": "courtroom",
+      "items": [
+        { "num": "16", "place": "PENTAGON", "text": "US launches another Caribbean boat strike, killing two", "source": "Al Jazeera + DW", "label": "CONFIRMED" },
+        { "num": "17", "place": "TEXAS", "text": "Tornadoes rake four southern states; at least 25 injured in Arkansas", "source": "BBC + AP", "label": "CONFIRMED" },
+        { "num": "18", "place": "CARACAS", "text": "300+ political prisoners still held a year after Maduro's removal", "source": "NPR", "label": "REPORTED" },
+        { "num": "19", "place": "NEW YORK", "text": "Mangione lawyers ask for 25-year maximum sentence", "source": "BBC", "label": "REPORTED" }
+      ]
+    },
+    {
+      "continent": "AMERICAS & OCEANIA",
+      "scene": "rainforest",
+      "items": [
+        { "num": "20", "place": "BRASILIA", "text": "Amazon fires surge as climate change and El Niño combine", "source": "AP", "label": "REPORTED" },
+        { "num": "21", "place": "SYDNEY", "text": "Bondi crowds mark one year since Hanukkah shooting", "source": "BBC + France 24", "label": "CONFIRMED" },
+        { "num": "22", "place": "AUSTRALIA", "text": "Indonesia evacuates hundreds from riot-hit Papua cities", "source": "France 24", "label": "REPORTED" }
+      ]
+    },
+    {
+      "continent": "GLOBAL",
+      "scene": "summit",
+      "items": [
+        { "num": "23", "place": "WASHINGTON", "text": "Senators move to subpoena Nvidia board over chip smuggling", "source": "AP + NPR", "label": "CONFIRMED" },
+        { "num": "24", "place": "NEW YORK", "text": "Wall Street's first 23-hour trading day kicks off", "source": "AP + BBC", "label": "CONFIRMED" },
+        { "num": "25", "place": "GENEVA", "text": "UN appeals for $37 billion in 2027 aid as wars and Ebola bite", "source": "France 24", "label": "REPORTED" },
+        { "num": "26", "place": "GLOBAL", "text": "November heat hit levels not expected until the 2030s", "source": "NPR + AP", "label": "CONFIRMED" }
+      ]
+    }
+  ],
+  "also": [
+    { "num": "27", "place": "LONDON", "text": "Critics hit BBC funding plan over licence fee", "source": "BBC" },
+    { "num": "28", "place": "WASHINGTON", "text": "Schumer won't seek 2028 re-election; first elected 1974", "source": "BBC" },
+    { "num": "29", "place": "MEXICO CITY", "text": "Thousands protest electoral rules", "source": "France 24" },
+    { "num": "30", "place": "NEW YORK", "text": "Trump posthumously pardons Billie Holiday", "source": "BBC" },
+    { "num": "31", "place": "SEOUL", "text": "LG Energy resumes output after cyberattack", "source": "AP" },
+    { "num": "32", "place": "DOHA", "text": "Qatar PM: Gulf security 'from within the region'", "source": "Al Jazeera" }
+  ],
+  "date_check": [
+    "El Salvador mass trial (2 Dec)",
+    "Argentina petro fire (3 Dec)",
+    "Kyiv opera hit (3 Dec)",
+    "Yvelines tribute (4 Dec)"
+  ],
+  "legend": {
+    "CONFIRMED": "2+ sources",
+    "OFFICIAL": "agency statement",
+    "REPORTED": "single wire",
+    "CLAIM": "uncorroborated"
+  },
+  "tally": { "CONFIRMED": 14, "OFFICIAL": 1, "REPORTED": 11 },
+  "attribution": "AS REPORTED INTO MONDAY 14:56 UTC · NPR 14:56Z · AP 14:31Z · BBC WORLD 13:51Z · FRANCE 24 09:44Z · DW 09:29Z · BBC 03:59Z · AL JAZEERA 03:47Z",
+  "method": "EVERY ITEM DATED 6-7 DEC UTC UNLESS MARKED · TIMELINE FROM SNAPSHOT CAPTURES 03:47-14:56Z",
+  "stats": [
+    { "figure": "26", "caption": "KILLED IN CHINA TUNNEL FIRE" },
+    { "figure": "122", "caption": "BODIES FOUND AT SA FUNERAL HOME" },
+    { "figure": "1,450", "caption": "MYANMAR NATIONALS DEPORTED" },
+    { "figure": "98", "caption": "KILLED IN NIGERIA ATTACKS" },
+    { "figure": "8", "caption": "DEAD IN REKO DIQ CAR BOMB" },
+    { "figure": "$37BN", "caption": "UN AID APPEAL FOR 2027" }
+  ],
+  "timeline": [
+    { "time": "03:47", "text": "Al Jazeera: US boat strike in the Caribbean kills two" },
+    { "time": "03:59", "text": "BBC confirms Hormuz F-16 'friendly fire'; pilot rescued by drone boat" },
+    { "time": "09:44", "text": "France 24: Eisenkot says he has the votes to form a government" },
+    { "time": "13:51", "text": "BBC World: Eisenkot in talks to broaden coalition ahead of vote" },
+    { "time": "14:31", "text": "AP: Eisenkot has formed the new government; Knesset vote within 7 days" },
+    { "time": "14:56", "text": "NPR: tunnel fire toll at 26; Eisenkot set to be Israel's next PM" }
+  ],
+  "leadCoords": [[56.5, 26.5], [35.21, 31.77], [64.3, 28.3]]
+}
